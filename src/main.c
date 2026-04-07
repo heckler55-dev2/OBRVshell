@@ -4,9 +4,7 @@
 #include "tokenizer.h"
 #include "executor.h"
 #include "builtins.h"
-
-#define MAX_LINE 1024
-#define MAX_ARGS 64
+#include "config.h"
 
 int main() {
     char input[MAX_LINE];

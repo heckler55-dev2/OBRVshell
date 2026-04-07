@@ -1,7 +1,7 @@
 #ifndef TOKENIZER_H
 #define TOKENIZER_H
 
-#define MAX_ARGS 64
+#include "config.h"
 
 int tokenize(char *input, char **args);
 
