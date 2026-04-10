@@ -11,7 +11,7 @@ int main() {
     char *args[MAX_ARGS];
 
     while (1) {
-        printf("user@HeShell:~$ ");
+        printf("user@OBRVshell:~$ ");
         fflush(stdout);
 
         if (fgets(input, sizeof(input), stdin) == NULL) break;
