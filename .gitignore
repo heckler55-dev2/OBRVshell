@@ -1,2 +1,4 @@
 OBRVshell
 src/*.o
+*.swp
+
