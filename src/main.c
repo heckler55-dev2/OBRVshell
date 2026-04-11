@@ -5,10 +5,13 @@
 #include "executor.h"
 #include "builtins.h"
 #include "config.h"
+#include <signal.h>
 
 int main() {
     char input[MAX_LINE];
     char *args[MAX_ARGS];
+
+signal(SIGINT, SIG_IGN);
 
     while (1) {
         printf("user@OBRVshell:~$ ");
