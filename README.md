@@ -16,7 +16,7 @@ dependencies: clang, make
 git clone https://github.com/heckler55-dev2/OBRVshell.git
 cd OBRVshell
 make
-./heshell
+./OBRVshell
 ```
 
 ## builtins
